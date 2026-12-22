@@ -26,7 +26,7 @@ scipy>=1.17
 torchao==0.17.0
 safetensors
 git+https://github.com/huggingface/diffusers.git@c943837899b16cbae2f619b8dd4f7bb6f07dd81a
-transformers==5.5.3
+transformers==5.25.0
 lycoris-lora==1.8.3
 flatten_json
 pyyaml
